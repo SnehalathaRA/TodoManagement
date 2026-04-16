@@ -1,0 +1,35 @@
+<h2>Signup</h2>
+
+<div>
+
+  <label for="name">Full Name</label><br>
+  <input id="name" type="text" placeholder="Enter your name" />
+  <br><br>
+
+  <label for="email">Email</label><br>
+  <input id="email" type="email" placeholder="Enter your email" />
+  <br><br>
+
+  <label for="username">Username</label><br>
+  <input id="username" type="text" placeholder="Choose username" />
+  <br><br>
+
+  <label for="phone">Phone</label><br>
+  <input id="phone" type="tel" placeholder="Enter phone number" />
+  <br><br>
+
+  <label for="password">Password</label><br>
+  <input id="password" type="password" placeholder="Enter password" />
+  <br><br>
+
+  <button (click)="signup()">Signup</button>
+
+</div>
+
+<p>{{message}}</p>
+<p>{{error}}</p>
+
+<p>
+  Already have an account?
+  <a href="/login">Login</a>
+</p>

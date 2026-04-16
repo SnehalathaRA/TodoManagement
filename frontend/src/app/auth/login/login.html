@@ -1,0 +1,20 @@
+<h2>Login</h2>
+<!-- <form #loginForm="ngForm" (ngSubmit)="login(loginForm)"> -->
+<div>
+    <label for="identifier">Identifier:</label>
+  <input  type="text" id="identifier" [(ngModel)]="identifier" placeholder="Email/Phone No/UserNAme"/>
+  <br><br>
+
+ <label for="password">Password:</label> 
+  <input type="password" id="password" name="password" [(ngModel)]="password" placeholder="Password" />
+  <br><br>
+
+  <button (click)="login()">Login</button>
+</div>
+
+<p>{{message}}</p>
+<p>{{error}}</p>
+<p>
+  New user?
+  <a href="/signup">Sign up</a>
+</p>
